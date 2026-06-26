@@ -1,0 +1,209 @@
+/* ── Page ── */
+body {
+  background: #f1f5f9;
+}
+
+/* ── Card ── */
+.form-card {
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  padding: 2.25rem 2rem;
+  max-width: 660px;
+}
+
+/* ── Header ── */
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.form-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #eff6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #3b82f6;
+}
+
+.form-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 2px;
+}
+
+.form-subtitle {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* ── Labels ── */
+.form-label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 5px;
+}
+
+/* ── Input with icon ── */
+.input-icon-wrap {
+  position: relative;
+}
+
+.input-icon-wrap svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  stroke: #9ca3af;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.input-icon-wrap .form-control,
+.input-icon-wrap .form-select {
+  padding-left: 38px;
+}
+
+/* ── Controls ── */
+.form-control,
+.form-select {
+  font-size: 14px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+textarea.form-control {
+  height: auto;
+  padding-left: 12px;
+  resize: vertical;
+}
+
+/* ── Priority pills ── */
+.priority-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.priority-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #374151;
+  transition: all 0.15s;
+  user-select: none;
+  margin: 0;
+  font-weight: 400;
+}
+
+.priority-pill input[type="radio"] {
+  display: none;
+}
+
+.priority-pill:hover,
+.priority-pill.active {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* ── Divider ── */
+.form-divider {
+  border-color: #f8fafc;
+  margin: 0 0 1.25rem;
+}
+
+/* ── Checkbox ── */
+.form-check-input {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  border: 1.5px solid #d1d5db;
+  margin-top: 1px;
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  border-color: #3b82f6;
+}
+
+.form-check-label {
+  font-size: 13px;
+  color: #374151;
+}
+
+.form-check-label a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+/* ── Validation feedback ── */
+.valid-feedback   { font-size: 12px; }
+.invalid-feedback { font-size: 12px; }
+
+/* ── Buttons ── */
+.btn-primary-custom {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 26px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.btn-primary-custom:hover  { background: #2563eb; color: #fff; }
+.btn-primary-custom:active { transform: scale(0.98); }
+
+.btn-secondary-custom {
+  background: none;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #6b7280;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.btn-secondary-custom:hover {
+  border-color: #d1d5db;
+  color: #374151;
+}
+
+/* ── Required note ── */
+.required-note {
+  font-size: 12px;
+  color: #94a3b8;
+}
